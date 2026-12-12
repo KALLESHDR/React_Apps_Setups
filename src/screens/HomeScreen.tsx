@@ -71,7 +71,7 @@ export function HomeScreen() {
 
       <View style={{ marginBottom: spacing.lg }}>
         <WelcomeBanner
-          badgeText="WELCOME ABOARD"
+          badgeText="WELCOME"
           title={`Welcome to ${APP_META.name}`}
           subtitle={APP_META.tagline}
           ctaLabel="Get Started"
